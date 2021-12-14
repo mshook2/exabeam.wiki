@@ -71,3 +71,37 @@ New Parser List:
 * `windefendera-atpalerts-1`
 * `s-o365-dlp-alert-1`
 
+Logs:
+
+* `/opt/exabeam/data/logs`
+* `Exabeam-web-commmon-health.log`
+
+Check front-end Health:
+
+1. `docker ps`
+2. `systemctl -eu exabeam-web-common`
+
+Check Version:
+
+1. `docker ps`
+2. `cd /opt/exabeam/exabeam_installer`
+3. `less version.yml`
+4. `exabeam-anayltics-status`
+5. `tail -f /opt/exabeam/data/log/exabeam.log`
+6. `jf Exabeam-anayltics-engine`
+
+
+Exabeam Support - Connor Sweeney (exabeam engineer)
+
+1. `exabeam-analytics-start`
+2. `lime-status`
+3. `date; lime-stop; sleep 30; lime-start; date`
+4. `lime-status`
+5. `less /opt/exabeam/data/logs/exabeam.log`
+6. `lime-stop && lime-start`
+7. `jf analytics-a`
+8. `everything-start`
+9. `jf exabeam-analytics-ui`
+
+
+
