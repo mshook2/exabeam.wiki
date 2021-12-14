@@ -108,5 +108,22 @@ Pre-check for Upgrade:
 1. `opt/exabeam_installer/init/`
 2. `./exabeam-multinode-deployment.sh`
 
+Mouton Report:
+
+1. scripts directory: `config.conf`
+2. `screen -LS mouton`
+3. `./mouton_client_1_4 --config config.conf`
+4. CTRL + A - lets go, 'd' - detaches/gets out
+5. `screen -r <#>`
+6. `tail -f screenlog.0`
+
+Mongo Queries:
+
+1. `cd config/default/`
+2. `mongo`
+3. `use event_db`
+4. `show collections`
+5. `db.alias_collection.findOne()`
+6. `db.events_20211029_m.find({_id:"<event-id>"}).pretty()`
 
 
