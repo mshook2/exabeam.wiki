@@ -103,5 +103,10 @@ Exabeam Support - Connor Sweeney (exabeam engineer)
 8. `everything-start`
 9. `jf exabeam-analytics-ui`
 
+Pre-check for Upgrade:
+
+1. `opt/exabeam_installer/init/`
+2. `./exabeam-multinode-deployment.sh`
+
 
 
