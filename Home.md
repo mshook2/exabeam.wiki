@@ -31,8 +31,8 @@ View syslog for the past hour:
 Check for space issues:
 
 1. `less ../exabeam_installer/`
-2. `docker ps | grep zoo'
-3. uptime
+2. `docker ps | grep zoo`
+3. `uptime`
 4. `cd data/logs`
 5. `grep -ir outof*`
 
